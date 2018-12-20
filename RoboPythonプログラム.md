@@ -1,6 +1,5 @@
 ロボカップサッカーシミュレーションのエージェント作成  
-http://www.net.c.dendai.ac.jp/~okitani/
-
+http://www.net.c.dendai.ac.jp/~okitani/  
 以下は増村さんのプログラムを理解するときに参考になったページを紹介します。<br>
 
 
