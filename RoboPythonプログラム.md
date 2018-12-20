@@ -17,4 +17,6 @@ https://qiita.com/chachamaru/items/a6b946d7034bf182d221
 player1  
 マルチスレッド処理を理解しよう(前編)  
 https://news.mynavi.jp/article/python-32/  
+Python 文字の位置を取得するサンプル(find/index)  
+https://itsakura.com/python-find-index  
 
