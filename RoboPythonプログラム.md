@@ -14,3 +14,7 @@ http://www.atmarkit.co.jp/ait/articles/0610/14/news021.html
 Pythonでreturn、return None、return記述なし、の違い  
 https://qiita.com/chachamaru/items/a6b946d7034bf182d221  
 
+player1  
+マルチスレッド処理を理解しよう(前編)  
+https://news.mynavi.jp/article/python-32/  
+
