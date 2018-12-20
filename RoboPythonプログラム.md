@@ -4,7 +4,7 @@ http://www.net.c.dendai.ac.jp/~okitani/
 以下は増村さんのプログラムを理解するときに参考になったページを紹介します。  
 https://github.com/onikazu/RoboPython  
 
-player0
+player0  
 pythonでsocket通信を勉強しよう  
 https://qiita.com/__init__/items/5c89fa5b37b8c5ed32a4  
 Python で自身の IP アドレスを取得したい  
