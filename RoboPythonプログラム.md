@@ -14,12 +14,20 @@ http://www.atmarkit.co.jp/ait/articles/0610/14/news021.html
 Pythonでreturn、return None、return記述なし、の違い  
 https://qiita.com/chachamaru/items/a6b946d7034bf182d221  
 
-player1  
+player1.py  
 マルチスレッド処理を理解しよう(前編)  
 https://news.mynavi.jp/article/python-32/  
 Python 文字の位置を取得するサンプル(find/index)  
 https://itsakura.com/python-find-index  
 
-player2  
+player2.py  
 Pythonで型を取得・判定するtype関数, isinstance関数  
 https://note.nkmk.me/python-type-isinstance/  
+
+player10.py  
+Pythonで三角関数を計算（sin, cos, tan, arcsin, arccos, arctan）  
+https://note.nkmk.me/python-math-sin-cos-tan/
+
+初心者のための三角関数講座～atan編～   
+https://78578203.at.webry.info/201101/article_2.html  
+
