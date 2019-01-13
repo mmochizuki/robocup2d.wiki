@@ -1,8 +1,12 @@
+このページは、参考情報、プログラムの修正点の順番で記載しています。
+
+増村さんのプログラムを理解するときに参考になったページを紹介します。  
+https://github.com/onikazu/RoboPython  
+
+# １．参考情報
+
 ロボカップサッカーシミュレーションのエージェント作成  
 http://www.net.c.dendai.ac.jp/~okitani/  
-
-以下は増村さんのプログラムを理解するときに参考になったページを紹介します。  
-https://github.com/onikazu/RoboPython  
 
 player0  
 pythonでsocket通信を勉強しよう  
@@ -30,4 +34,7 @@ https://note.nkmk.me/python-math-sin-cos-tan/
 
 初心者のための三角関数講座～atan編～   
 https://78578203.at.webry.info/201101/article_2.html  
+
+# ２．プログラムの修正点
+
 
