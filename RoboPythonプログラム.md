@@ -1,6 +1,6 @@
 このページは、参考情報、プログラムの修正点の順番で記載しています。
 
-増村さんのプログラムを理解するときに参考になったページを紹介します。  
+RoboPythonプログラムを理解するときに参考になったページを紹介します。  
 https://github.com/onikazu/RoboPython  
 
 # １．参考情報
@@ -79,3 +79,20 @@ if pos["x"] == self.OUT_OF_RANGE:
 
 if pos["y"] == self.OUT_OF_RANGE:
            return
+
+## 修正点4  
+player21.pyのdef __init__(self):の最後の部分に、
+下記のようなループがあります。
+
+   '''
+       for i in range(self.GAME_LENGTH):
+           self.m_iTime = i
+           self.setKickTarget()
+           self.setMoveTarget()
+           self.setFaceTarget()
+       self.m_iTime = 0
+   '''
+
+この部分は実行しても意味はないと思いますし、
+このようにコメントアウトしたところ、
+サーバーに選手を登録する時間が、かなり短くなりました。 
