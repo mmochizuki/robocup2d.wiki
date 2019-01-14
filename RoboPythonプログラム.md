@@ -84,14 +84,14 @@ if pos["y"] == self.OUT_OF_RANGE:
 player21.pyのdef __init__(self):の最後の部分に、
 下記のようなループがあります。
 
-   '''
-       for i in range(self.GAME_LENGTH):
-           self.m_iTime = i
-           self.setKickTarget()
-           self.setMoveTarget()
-           self.setFaceTarget()
-       self.m_iTime = 0
-   '''
+   '''  
+       for i in range(self.GAME_LENGTH):  
+           self.m_iTime = i  
+           self.setKickTarget()  
+           self.setMoveTarget()  
+           self.setFaceTarget()  
+       self.m_iTime = 0  
+   '''  
 
 この部分は実行しても意味はないと思いますし、
 このようにコメントアウトしたところ、
