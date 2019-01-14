@@ -36,7 +36,7 @@ https://note.nkmk.me/python-math-sin-cos-tan/
 https://78578203.at.webry.info/201101/article_2.html  
 
 # ２．プログラムの修正点
-## （１）修正点１
+## 修正点１
 player8.pyの240行くらいのところに、「W = 1 / dist」という行があり、
 このdistが0となるときにエラーとなります。
 このエラーが起こると下記のように表示され、
@@ -45,7 +45,7 @@ ZeroDivisionError: float division by zero
 
 解決方法として、「W = 1 / (dist + 0.1)」と分母に小さな数を加えました。
 
-## （２）修正点２
+## 修正点２
 ２つ目がplayer11の最初の部分にある、self.GAME_LENGTH = 6000の部分です。
 この数字が6000のままだと、前後半終了後に同点でも延長戦に入ることができません。
 この数字を10000に変更すると、延長戦も戦えるようになりました。
@@ -54,3 +54,28 @@ ZeroDivisionError: float division by zero
 延長戦が終わっても同点の場合はPK戦にになりますが、
 この部分に対応するプログラムは入っていないので、
 プレイヤーは動かない状態です。
+
+## 修正点３  
+選手がフィールドの外に出たまま、
+戻ってこなくなる問題を修正する箇所を見つけました。
+
+player8.pyのdef estimatePosition()関数の
+240行あたりの下記の記載があります。
+
+result = {"x": 999, "y": 999}
+
+こちらを下記のように修正して下さい。
+
+result = {"x": self.OUT_OF_RANGE, "y": self.OUT_OF_RANGE}
+
+この部分はplayer18.pyのdef analyzeVisualMessage(self, message)
+から呼び出されるのですが、修正後のプログラムにすると、
+自分の位置を上手く計算できなかったときは、
+下記の処理が行われることによってこのステップのプログラムが停止し、
+次のステップに入ります。
+
+if pos["x"] == self.OUT_OF_RANGE:
+           return
+
+if pos["y"] == self.OUT_OF_RANGE:
+           return
