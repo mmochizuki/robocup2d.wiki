@@ -30,7 +30,7 @@ https://note.nkmk.me/python-type-isinstance/
 
 player10.py  
 Pythonで三角関数を計算（sin, cos, tan, arcsin, arccos, arctan）  
-https://note.nkmk.me/python-math-sin-cos-tan/
+https://note.nkmk.me/python-math-sin-cos-tan/  
 三角関数は何に使えるのか 〜 サイン・コサイン・タンジェントの活躍 〜  
 https://qiita.com/drken/items/41b4ec6bde794cbcd0f6?utm_source=Qiita%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9&utm_campaign=187fbf7dda-Qiita_newsletter_345_01_15_2019&utm_medium=email&utm_term=0_e44feaa081-187fbf7dda-33559721  
 
