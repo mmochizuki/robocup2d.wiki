@@ -23,6 +23,8 @@ player1.py
 https://news.mynavi.jp/article/python-32/  
 Python 文字の位置を取得するサンプル(find/index)  
 https://itsakura.com/python-find-index  
+Python の super() 関数の使い方   
+https://www.lifewithpython.com/2014/01/python-super-function.html  
 
 player2.py  
 Pythonで型を取得・判定するtype関数, isinstance関数  
