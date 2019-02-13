@@ -85,7 +85,7 @@ if pos["y"] == self.OUT_OF_RANGE:
            return
 
 ## 修正点4  
-player21.pyのdef __init__(self):の最後の部分に、
+player20.pyのdef __init__(self):の最後の部分に、
 下記のようなループがあります。
 
    '''  
