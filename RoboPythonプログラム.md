@@ -47,7 +47,7 @@ player8.pyの240行くらいのところに、「W = 1 / dist」という行が�
 プレイヤーが止まってしまいます。
 ZeroDivisionError: float division by zero
 
-解決方法として、「W = 1 / (dist + 0.1)」と分母に小さな数を加えました。
+解決方法として、「W = 1 / (dist + 0.00001)」と分母に小さな数を加えました。
 
 ## 修正点２
 ２つ目がplayer11の最初の部分にある、self.GAME_LENGTH = 6000の部分です。
