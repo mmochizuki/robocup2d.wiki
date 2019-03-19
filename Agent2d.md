@@ -13,7 +13,7 @@ https://jaist.dl.osdn.jp/rctools/46021/RoboCup2DGuideBook-1.0.pdf
 # 3.参考情報
 ## (1)Agent2d
 秋山さんホームページ  
-http://rctools.osdn.jp/pukiwiki/
+http://rctools.osdn.jp/pukiwiki/  
 秋山さん論文紹介ページ  
 http://resweb2.jhk.adm.fukuoka-u.ac.jp/FukuokaUnivHtml/info/5687/R110J.html   
 
