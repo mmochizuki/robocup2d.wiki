@@ -18,5 +18,14 @@ http://rctools.osdn.jp/pukiwiki/
 http://resweb2.jhk.adm.fukuoka-u.ac.jp/FukuokaUnivHtml/info/5687/R110J.html   
 The RoboCup Soccer Simulator  
 https://rcsoccersim.github.io/  
+世界大会出場チームのアルゴリズム説明（Team Description Paper）  
+https://wrighteagle2d.github.io/robocup_tdps.html  
+
+## (2)C、C++関連  
+C言語本格入門～基礎知識からコンピュータの本質まで
+http://gihyo.jp/book/2018/978-4-7741-9616-9　　
+私もこちらで勉強しており、分かりやすくおすすめです。
+
+
 
 
