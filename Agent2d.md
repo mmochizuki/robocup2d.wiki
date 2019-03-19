@@ -22,9 +22,13 @@ https://rcsoccersim.github.io/
 https://wrighteagle2d.github.io/robocup_tdps.html  
 
 ## (2)C、C++関連  
-C言語本格入門～基礎知識からコンピュータの本質まで
+C言語本格入門～基礎知識からコンピュータの本質まで  
 http://gihyo.jp/book/2018/978-4-7741-9616-9　　
-私もこちらで勉強しており、分かりやすくおすすめです。
+私もこちらで勉強しており、分かりやすくおすすめです。  
+
+スラスラわかるC++ 第2版  
+https://www.shoeisha.co.jp/book/detail/9784798153872  
+分かりやすそうな本なので購入しました。  
 
 
 
