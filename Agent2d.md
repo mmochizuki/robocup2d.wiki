@@ -11,7 +11,7 @@ https://www.jstage.jst.go.jp/article/jsoft/23/6/23_838/_pdf
 https://jaist.dl.osdn.jp/rctools/46021/RoboCup2DGuideBook-1.0.pdf  
 
 RoboCupサッカー2Dシミュレーション講習会@秋キャンプ2011  
-下記のページの「講習会」と記載してある部分の「occersim2d-slide.pdf」というファイルをダウンロードして下さい。  
+ 下記のページの「講習会」と記載してある部分の「occersim2d-slide.pdf」というファイルをダウンロードして下さい。  
 http://rc-oz.osdn.jp/pukiwiki/index.php?cmd=read&page=Event%2F2011%2FCamp&word=2011  
 
 サッカーシミュレーションリーグ - 情報処理学会電子図書館  
