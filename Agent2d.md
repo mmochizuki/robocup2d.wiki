@@ -1,3 +1,6 @@
+# 試合用ファイル置き場
+https://github.com/kumitatepazuru/robocup-public-file/
+
 # agent2dスタートアップマニュアル
 https://github.com/mmochizuki/robocup2d
 
